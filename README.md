@@ -1,28 +1,29 @@
 # HI 👋 I'M TESFALEM   MARKOS
 
 💻 FULL STACK DEVELOPER 
+
 🌍 BASED  IN  ETHIOPIA 
+
 🚀 PASSIONATE  ABOUT WEB DEVELOPMENT, MICROSERVICE INTEGRATION, GAMING, MOBILE APP AND RELATED TECH STACKS....... 
 
 ---
 
 ## 🔧SKILLS
+![HTML](https://img.shields.io/badge/-HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 
-![HTML](https://img.shields.io/badge/-HTML-3776AB?style=for-the-badge&logo=HTML&logoColor=white)
+![CSS](https://img.shields.io/badge/-CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-![CSS](https://img.shields.io/badge/-CSS-3776AB?style=for-the-badge&logo=CSS&logoColor=yellow)
+![React Native](https://img.shields.io/badge/-React%20Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 
-![reactNative](https://img.shields.io/badge/-reactNative-3776AB?style=for-the-badge&logo=reactNative&logoColor=black)
+![Node.js](https://img.shields.io/badge/-Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
 
-![node.js](https://img.shields.io/badge/-node.js-3776AB?style=for-the-badge&logo=node.js&logoColor=purple)
+![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
-![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=green)
+![PHP](https://img.shields.io/badge/-PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 
-![php](https://img.shields.io/badge/-Php-3776AB?style=for-the-badge&logo=php&logoColor=blue)
+![Git](https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-![git](https://img.shields.io/badge/-git-3776AB?style=for-the-badge&logo=git&logoColor=brown)
-
-![mysql](https://img.shields.io/badge/-mysql-3776AB?style=for-the-badge&logo=mysql&logoColor=black)
+![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
 ---
 
