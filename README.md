@@ -29,7 +29,7 @@
 
 🌐 Connect With Me
 
-- 🔗 Portfolio: https://new-protfolio-3.onrender.com   
+- 🔗 Portfolio: coming soon......  
 - 📧 Email: tesfutesfalemmarkos@gmail.com
 - Telegram u.n=@tesfu_22
   
